@@ -1,0 +1,132 @@
+    .citser{
+        width: 80%;
+        padding: 12px;
+        display: inline;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        
+    }
+
+    .weatherinfo{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto; 
+    margin: 0;
+    max-height: none;     
+    padding: 5%;     
+    padding-bottom: 5%;    
+}
+
+   .thirddiv{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin: 0;
+    gap: 5px;    
+    margin-top: 0;   
+}
+    
+    .dat{
+        font-size: x-small;
+    }
+
+    .contain{
+        font-size: small;
+        border-radius: 15px;
+        background-color: white;
+        margin: 3px;
+        padding: 6px;
+        border: grey solid;
+        max-width: none;
+    }
+
+
+    .bg{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        background-color: rgb(238, 231, 231);
+        overflow: hidden;
+    }
+    .cent{
+        text-align: center;
+    }
+    .firstdiv{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border: black solid;
+    border-radius: 15px;
+    display: block;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    background-color: white;
+    backdrop-filter: blur(20%);
+    max-width: 400px;
+    min-width: 400px;
+    text-align: center;
+    box-shadow: 0 4px 10px black;
+}
+
+    .main{
+        min-height: 100vh;        
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    }
+
+    .afterfirstdiv{
+       display: block;
+       padding: 10px;
+    }
+
+    .imgweather{
+        
+        width: 200%;
+    }
+
+    p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+
+    .spart{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        text-align: center;
+        display: block;
+        padding: 5px;
+    }
+
+    .lastdiv{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        padding: 3%;
+    }
+
+    td{
+        display: inline-block;
+    }
+
+
+    .imgweather{
+    width: 40%;
+    display: inline;
+    }
+
+    .line{
+        display: inline;
+    }
+
+    .searchbut{
+        width: auto;
+        height: auto;
+        padding: 8px;
+        font-size: medium;
+    }
+
+    .spanblock{
+        font-size: large;
+        padding-top: 3%;
+        padding: 2%;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+
+    .aligncent{
+    padding-top: 0;
+    margin-top: 0;
+    text-align: center;
+    display: block;
+    }
